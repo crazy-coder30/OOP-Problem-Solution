@@ -14,6 +14,7 @@ public class Task01 {
             return balance;
         }
         return balance - amount;
+
     }
 
     public static void main(String[] args) {
